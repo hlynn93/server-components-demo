@@ -1,0 +1,7 @@
+{
+  "stock-card": {
+    "url": "http://localhost:4001/remoteEntry.js",
+    "scope": "financial_remote",
+    "module": "./StockCard"
+  }
+}
